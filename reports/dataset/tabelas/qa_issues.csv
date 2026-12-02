@@ -1,0 +1,11 @@
+board,obj_idx,kind,detail
+ArduinoMega_Bottom,,duplicate_image,ArduinoMega_Bottom.png ≈ ArduinoMega_Bottom.jpg (dif. média 0.13/255) — ignorada
+ArduinoMega_Top,,duplicate_image,ArduinoMega_Top.jpg ≈ ArduinoMega_Top.png (dif. média 0.14/255) — ignorada
+DuetWIFI_Bottom,,duplicate_image,DuetWIFI_Bottom.png ≈ DuetWIFI_Bottom.jpg (dif. média 0.24/255) — ignorada
+DuetWIFI_Top,,duplicate_image,DuetWIFI_Top.png ≈ DuetWIFI_Top.jpg (dif. média 0.15/255) — ignorada
+OlimexRed,,duplicate_image,OlimexRed.png ≈ OlimexRed.jpg (dif. média 0.11/255) — ignorada
+Spartan6Redux_Top,200.0,malformed_name,"'""component text""\tI'"
+Spartan6Redux_Top,201.0,malformed_name,"'""component text""\tM'"
+ThingMagicM6e,,duplicate_image,ThingMagicM6e.png ≈ ThingMagicM6e.jpg (dif. média 0.10/255) — ignorada
+ThingMagicM6e,15.0,malformed_name,"'connector\t""Port 2""'"
+UTL-016,166.0,malformed_name,"'text ""LTC2274\t ADC""'"

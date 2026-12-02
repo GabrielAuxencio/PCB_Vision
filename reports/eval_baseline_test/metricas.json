@@ -1,0 +1,31 @@
+{
+  "modelo": "models/baseline_classico.joblib",
+  "backend": "baseline-classico",
+  "split": "test",
+  "imagens": 8,
+  "placas": [
+    "EDA-008_Bottom",
+    "EDA-008_Top",
+    "RPI3B_Bottom",
+    "RPI3B_Top",
+    "SystemAce_Bottom",
+    "SystemAce_Top",
+    "ThingMagicM6e",
+    "UTL-103"
+  ],
+  "mAP50": 0.23671419892054926,
+  "mAP50_95": 0.09777978805065093,
+  "score_thr": 0.65,
+  "limiar_operacao": 0.65,
+  "origem_limiar": "validação (--params-from)",
+  "pos_processamento": {
+    "nms_iou": 0.3,
+    "ios_thr": 0.6,
+    "cross_iou": 0.3
+  },
+  "MAE_total_por_imagem": 44.625,
+  "erro_relativo_medio_total": 0.6465485537678558,
+  "tempo_medio_por_imagem_s": 36.426704887750134,
+  "incertos_no_limiar": 174,
+  "detectados_no_limiar": 1164
+}

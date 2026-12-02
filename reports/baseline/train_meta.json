@@ -1,0 +1,23 @@
+{
+  "modelo": "baseline clássico: RF por pixel + propostas (ilhas + Selective Search) + HGB por região",
+  "treino_placas": 33,
+  "amostras_regioes": {
+    "fundo": 132000,
+    "resistor": 9172,
+    "capacitor": 16884,
+    "diode": 696,
+    "transistor": 566,
+    "ic": 5755,
+    "led": 1649,
+    "inductor": 892,
+    "connector": 7880
+  },
+  "rf_arvores": 40,
+  "hgb_iteracoes": 400,
+  "work_long": 1600,
+  "tempo_treino_s": {
+    "rf": 47.9,
+    "hgb": 1329.8
+  },
+  "seed": 42
+}

@@ -1,0 +1,16 @@
+verificacao,count
+xml_count,0
+missing_image,0
+unreadable_image,0
+duplicate_image,6
+filename_mismatch,0
+size_mismatch,0
+malformed_name,4
+unmapped_type,0
+nan_coord,0
+swapped_corners,0
+out_of_bounds,0
+degenerate,0
+exact_duplicate,0
+near_duplicate,0
+class_conflict,0

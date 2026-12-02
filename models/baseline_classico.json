@@ -1,0 +1,31 @@
+{
+  "modelo": "baseline_classico.joblib",
+  "descricao": "Baseline clássico (CPU, sem deep learning): RF por pixel + propostas + HGB por região. ~35–55 s por imagem em 2 núcleos.",
+  "limiares_recomendados": {
+    "deteccao": 0.65,
+    "classificacao": 0.85
+  },
+  "pos_processamento_recomendado": {
+    "nms_iou": 0.3,
+    "ios_thr": 0.6,
+    "cross_iou": 0.3
+  },
+  "metricas_teste": {
+    "placas": 8,
+    "mAP50": 0.23671419892054926,
+    "mAP50_95": 0.09777978805065093,
+    "limiar": 0.65,
+    "MAE_contagem_total_por_imagem": 44.625,
+    "por_classe_AP50": {
+      "resistor": 0.5477,
+      "capacitor": 0.6892,
+      "diode": 0.0,
+      "transistor": 0.0,
+      "ic": 0.3468,
+      "led": 0.1881,
+      "inductor": 0.0,
+      "connector": 0.122
+    }
+  },
+  "aviso": "Baseline de referência com desempenho limitado (mAP50 de teste 0,24; diodos, transistores e indutores não detectados). Use um modelo YOLO treinado para resultados confiáveis."
+}

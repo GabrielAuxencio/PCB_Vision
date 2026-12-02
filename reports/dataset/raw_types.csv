@@ -1,0 +1,34 @@
+norm_type,instances,images,role,mapped_to
+text,9190,47,background,
+capacitor,2532,43,target,capacitor
+resistor,2111,44,target,resistor
+component text,995,43,background,
+connector,621,47,target,connector
+ic,386,39,target,ic
+pads,332,38,background,
+pins,317,19,background,
+test point,292,23,background,
+unknown,281,16,ignore,
+electrolytic capacitor,246,19,target,capacitor
+led,214,30,target,led
+jumper,85,21,background,
+button,85,22,background,
+transistor,84,20,target,transistor
+resistor network,74,20,target,resistor
+inductor,69,19,target,inductor
+diode,69,20,target,diode
+switch,58,19,background,
+emi filter,51,10,background,
+clock,37,19,background,
+ferrite bead,30,8,target,inductor
+potentiometer,7,5,background,
+fuse,7,4,background,
+resistor jumper,6,4,target,resistor
+zener diode,5,3,target,diode
+display,5,5,background,
+heatsink,4,2,background,
+diode zener array,3,2,target,diode
+capacitor jumper,2,1,target,capacitor
+battery,1,1,background,
+buzzer,1,1,background,
+transformer,1,1,background,

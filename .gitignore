@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+data/
+runs/
+outputs/
+ext/
+reports/eval_*_val/
+*.onnx
+*.pt
+!models/.gitkeep
+.pytest_cache/

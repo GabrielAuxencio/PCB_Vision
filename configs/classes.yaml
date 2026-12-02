@@ -1,0 +1,52 @@
+# PCB Vision — definição canônica de classes e mapeamento de rótulos brutos.
+# A ordem da lista `classes` define o id YOLO (0..N-1). Não reordene depois de treinar.
+classes:
+  - {key: resistor,   name_pt: Resistor,            plural_pt: Resistores,            required: true,  color: "#E4572E"}
+  - {key: capacitor,  name_pt: Capacitor,           plural_pt: Capacitores,           required: true,  color: "#2E86AB"}
+  - {key: diode,      name_pt: Diodo,               plural_pt: Diodos,                required: true,  color: "#F2A541"}
+  - {key: transistor, name_pt: Transistor,          plural_pt: Transistores,          required: true,  color: "#8E44AD"}
+  - {key: ic,         name_pt: Circuito integrado,  plural_pt: Circuitos integrados,  required: true,  color: "#27AE60"}
+  - {key: led,        name_pt: LED,                 plural_pt: LEDs,                  required: false, color: "#FF5DA2"}
+  - {key: inductor,   name_pt: Indutor,             plural_pt: Indutores,             required: false, color: "#00B8A9"}
+  - {key: connector,  name_pt: Conector,            plural_pt: Conectores,            required: false, color: "#7F8C8D"}
+
+# Tipos brutos do PCB-WACV-2019 (campo object.name = "TIPO RÓTULO"), já normalizados
+# (minúsculas, espaços simples). Tipos ausentes daqui e de `background`/`ignore` geram alerta.
+raw_mapping:
+  resistor: resistor
+  resistor network: resistor      # rede/array resistivo: 1 componente resistivo
+  resistor jumper: resistor       # resistor 0 ohm
+  capacitor: capacitor
+  electrolytic capacitor: capacitor
+  capacitor jumper: capacitor
+  diode: diode
+  zener diode: diode
+  diode zener array: diode
+  transistor: transistor
+  ic: ic
+  led: led
+  inductor: inductor
+  ferrite bead: inductor          # elemento indutivo (ferrite) — decisão documentada no README
+  connector: connector
+
+# Não são classes-alvo: permanecem na imagem como fundo (o modelo NÃO deve detectá-los).
+background: [text, component text, pads, pins, test point, button, jumper, switch,
+             emi filter, clock, fuse, potentiometer, display, heatsink, transformer,
+             battery, buzzer]
+
+# Componente físico de tipo desconhecido: não é fundo confiável. Nos tiles de treino YOLO
+# a região é mascarada (preenchida com cor média borrada) para não ensinar "componente = fundo".
+ignore: [unknown]
+
+# Mapeamentos para datasets externos (por nome de classe em data.yaml, sem diferenciar maiúsculas).
+external_mapping:
+  resistor: resistor
+  capacitor: capacitor
+  electrolytic capacitor: capacitor
+  ic: ic
+  inductor: inductor
+  diode: diode
+  led: led
+  transistor: transistor
+  connector: connector
+  # descartados: oscillator, switch/button, other, marker, potentiometer

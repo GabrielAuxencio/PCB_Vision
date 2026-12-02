@@ -1,0 +1,9 @@
+cls,instances,images,median_w_px,median_h_px
+resistor,2191,44,32.0,33.0
+capacitor,2780,43,36.0,35.0
+diode,77,23,77.0,80.0
+transistor,84,20,64.5,61.0
+ic,386,39,105.0,110.5
+led,214,30,57.0,65.0
+inductor,99,22,58.0,81.0
+connector,621,47,148.0,148.0

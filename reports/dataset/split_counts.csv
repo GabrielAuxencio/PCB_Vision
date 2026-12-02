@@ -1,0 +1,10 @@
+cls,train,val,test
+resistor,1726,261,204
+capacitor,2162,255,363
+diode,54,12,11
+transistor,59,14,11
+ic,258,40,88
+led,150,27,37
+inductor,71,10,18
+connector,420,124,77
+TOTAL,4900,743,809
