@@ -309,3 +309,4 @@ tests/                        pytest (geometria, VOC, contagem, fatiamento, ONNX
   (tiles 1024 px com 25 % de sobreposição, split por placa, passagem global para componentes grandes).
 * Ultralytics YOLO é distribuído sob AGPL-3.0; uso comercial fechado exige licença da Ultralytics.
 # PCB_Vision
+# PCB_Vision
