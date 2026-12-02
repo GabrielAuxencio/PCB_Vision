@@ -310,3 +310,4 @@ tests/                        pytest (geometria, VOC, contagem, fatiamento, ONNX
 * Ultralytics YOLO é distribuído sob AGPL-3.0; uso comercial fechado exige licença da Ultralytics.
 # PCB_Vision
 # PCB_Vision
+# PCB_Vision
